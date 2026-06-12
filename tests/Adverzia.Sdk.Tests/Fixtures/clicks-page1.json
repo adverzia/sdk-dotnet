@@ -1,0 +1,82 @@
+{
+  "current_page": 1,
+  "data": [
+    {
+      "id": 100,
+      "organization_id": 5,
+      "participant_id": 7,
+      "campaign_id": 1,
+      "url_id": 10,
+      "customer_id": 55,
+      "metadata": {
+        "browser": "Chrome 125",
+        "mobile": false,
+        "user_agent": "Mozilla/5.0",
+        "screen": "2560x1440",
+        "viewport": "1280x720",
+        "dl": "https://merchant.example.com/landing?ref=abc123",
+        "rl": "https://www.google.com/",
+        "interactions": [{ "ev": "signup_cta", "at": "2026-06-01T12:00:05Z" }]
+      },
+      "url": "https://merchant.example.com/landing",
+      "location": { "country": "IT", "city": "Milano" },
+      "ip": "203.0.113.10",
+      "fraud": false,
+      "fraud_message": null,
+      "created_at": "2026-06-01T12:00:00.000000Z",
+      "updated_at": "2026-06-01T12:00:05.000000Z",
+      "participant": { "id": 7, "name": "Alice Rossi", "referral_code": "abc123", "status": "active" },
+      "campaign": { "id": 1, "name": "Summer Referrals" },
+      "customer": {
+        "id": 55,
+        "organization_id": 5,
+        "participant_id": 7,
+        "campaign_id": 1,
+        "underReview": false,
+        "customer_id": "user-42",
+        "ip": "203.0.113.10",
+        "email": "jane@example.com",
+        "name": "Jane Doe",
+        "last_login": null,
+        "metadata": null,
+        "created_at": "2026-06-01T12:05:00.000000Z",
+        "updated_at": "2026-06-01T12:05:00.000000Z"
+      }
+    },
+    {
+      "id": 101,
+      "organization_id": 5,
+      "participant_id": 7,
+      "campaign_id": 1,
+      "url_id": null,
+      "customer_id": null,
+      "metadata": null,
+      "url": null,
+      "location": null,
+      "ip": "203.0.113.99",
+      "fraud": true,
+      "fraud_message": "Duplicate IP within 60 minutes",
+      "created_at": "2026-06-01T12:30:00.000000Z",
+      "updated_at": "2026-06-01T12:30:00.000000Z",
+      "participant": null,
+      "campaign": null,
+      "customer": null
+    }
+  ],
+  "first_page_url": "https://api.test.local/v1/partner/clicks?page=1",
+  "from": 1,
+  "last_page": 3,
+  "last_page_url": "https://api.test.local/v1/partner/clicks?page=3",
+  "links": [
+    { "url": null, "label": "&laquo; Previous", "active": false },
+    { "url": "https://api.test.local/v1/partner/clicks?page=1", "label": "1", "active": true },
+    { "url": "https://api.test.local/v1/partner/clicks?page=2", "label": "2", "active": false },
+    { "url": "https://api.test.local/v1/partner/clicks?page=2", "label": "Next &raquo;", "active": false }
+  ],
+  "next_page_url": "https://api.test.local/v1/partner/clicks?page=2",
+  "path": "https://api.test.local/v1/partner/clicks",
+  "per_page": 25,
+  "prev_page_url": null,
+  "to": 2,
+  "total": 51
+}

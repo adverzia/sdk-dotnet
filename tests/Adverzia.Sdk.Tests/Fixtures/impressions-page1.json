@@ -1,0 +1,31 @@
+{
+  "current_page": 1,
+  "data": [
+    {
+      "id": 200,
+      "organization_id": 5,
+      "participant_id": 7,
+      "campaign_id": 1,
+      "url_id": 10,
+      "ip": "203.0.113.10",
+      "location": { "country": "IT" },
+      "url": "https://merchant.example.com/landing",
+      "metadata": null,
+      "created_at": "2026-06-01T11:59:58.000000Z",
+      "updated_at": "2026-06-01T11:59:58.000000Z",
+      "participant": { "id": 7, "name": "Alice Rossi", "referral_code": "abc123" },
+      "campaign": { "id": 1, "name": "Summer Referrals" }
+    }
+  ],
+  "first_page_url": "https://api.test.local/v1/partner/impressions?page=1",
+  "from": 1,
+  "last_page": 1,
+  "last_page_url": "https://api.test.local/v1/partner/impressions?page=1",
+  "links": [],
+  "next_page_url": null,
+  "path": "https://api.test.local/v1/partner/impressions",
+  "per_page": 25,
+  "prev_page_url": null,
+  "to": 1,
+  "total": 1
+}

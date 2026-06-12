@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{8716EB3C-DA01-4A61-B9ED-F9A9CB0B2D28}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Adverzia.Sdk", "src\Adverzia.Sdk\Adverzia.Sdk.csproj", "{C2E1D6F9-2A2B-4FA6-A9D2-156508E078E7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{06564F0A-E112-4A0E-97E8-00D73F41F99F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Adverzia.Sdk.Tests", "tests\Adverzia.Sdk.Tests\Adverzia.Sdk.Tests.csproj", "{7A7C9DBB-46B1-443D-A181-7F57846679CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C2E1D6F9-2A2B-4FA6-A9D2-156508E078E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2E1D6F9-2A2B-4FA6-A9D2-156508E078E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2E1D6F9-2A2B-4FA6-A9D2-156508E078E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2E1D6F9-2A2B-4FA6-A9D2-156508E078E7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A7C9DBB-46B1-443D-A181-7F57846679CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A7C9DBB-46B1-443D-A181-7F57846679CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A7C9DBB-46B1-443D-A181-7F57846679CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A7C9DBB-46B1-443D-A181-7F57846679CA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C2E1D6F9-2A2B-4FA6-A9D2-156508E078E7} = {8716EB3C-DA01-4A61-B9ED-F9A9CB0B2D28}
+		{7A7C9DBB-46B1-443D-A181-7F57846679CA} = {06564F0A-E112-4A0E-97E8-00D73F41F99F}
+	EndGlobalSection
+EndGlobal

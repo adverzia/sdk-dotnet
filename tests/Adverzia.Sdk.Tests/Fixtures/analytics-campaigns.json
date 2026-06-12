@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Summer Referrals",
+    "slug": "summer-referrals",
+    "published": true,
+    "commission_type": "fixed",
+    "participants_count": 12,
+    "clicks_count": 340,
+    "impressions_count": 900,
+    "conversions_count": 25,
+    "commissions_count": 25,
+    "commissions_sum_amount": "25000",
+    "created_at": "2026-03-17T10:00:00.000000Z",
+    "updated_at": "2026-06-01T09:00:00.000000Z"
+  },
+  {
+    "id": 2,
+    "name": "Percentage Promo",
+    "slug": "percentage-promo",
+    "published": false,
+    "commission_type": "percentage_sale",
+    "participants_count": 0,
+    "clicks_count": 0,
+    "impressions_count": 0,
+    "conversions_count": 0,
+    "commissions_count": 0,
+    "commissions_sum_amount": null,
+    "created_at": "2026-04-01T08:00:00.000000Z",
+    "updated_at": "2026-04-01T08:00:00.000000Z"
+  }
+]

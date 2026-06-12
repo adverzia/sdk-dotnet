@@ -1,0 +1,23 @@
+[
+  {
+    "id": 10,
+    "organization_id": 5,
+    "user_id": null,
+    "campaign_id": 1,
+    "participant_id": 7,
+    "shortened_url": "https://advz.it/r/abc123",
+    "original_url": "https://merchant.example.com/landing",
+    "fb_shares": 3,
+    "twitter_shares": 0,
+    "email_shares": 1,
+    "linkedin_shares": 0,
+    "whatsapp_shares": 2,
+    "clicks_count": 42,
+    "impressions_count": 120,
+    "conversions_count": 5,
+    "created_at": "2026-04-10T12:00:00.000000Z",
+    "updated_at": "2026-06-01T12:00:00.000000Z",
+    "campaign": { "id": 1, "name": "Summer Referrals", "slug": "summer-referrals", "commission_type": "fixed" },
+    "participant": { "id": 7, "name": "Alice", "firstname": "Alice", "lastname": "Rossi", "email": "alice@example.com", "referral_code": "abc123", "status": "active" }
+  }
+]
